@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LittleSprout</string>
+    <string name="tab_home">Guide</string>
+    <string name="tab_months">6–12 Mo</string>
+    <string name="tab_feeding">Solids</string>
+    <string name="tab_safety">Care &amp; Safety</string>
+    <string name="search_placeholder">Search feeding, sleep, fever, play…</string>
+    <string name="medical_disclaimer">Educational guide based on general pediatric best practices. Always consult your pediatrician for individualized medical advice.</string>
+</resources>

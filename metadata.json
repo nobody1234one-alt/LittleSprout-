@@ -1,0 +1,6 @@
+{
+  "name": "LittleSprout",
+  "description": "A comprehensive offline care handbook for parents and caregivers handling babies from 6 to 12 months, covering month-by-month milestones, feeding and solids, sleep routines, gentle handling, safety checklists, and pediatric care guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
